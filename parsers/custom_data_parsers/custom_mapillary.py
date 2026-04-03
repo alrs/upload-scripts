@@ -4,7 +4,7 @@ This module contains custom mapillary images parsers.
 import json
 from typing import Dict, Optional
 
-from exifread.classes import IfdTag
+from exifread.core.ifd_tag import IfdTag
 
 from common.models import OSCDevice
 from parsers.exif.exif import ExifParser

@@ -6,7 +6,8 @@ from typing import Optional, Dict, List, Type
 import exifread
 import imagesize
 
-from exifread.classes import Ratio, IfdTag
+from exifread.utils import Ratio
+from exifread.core.ifd_tag import IfdTag
 
 from common.models import (
     PhotoMetadata,
